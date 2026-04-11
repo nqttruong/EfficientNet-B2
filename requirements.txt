@@ -1,0 +1,42 @@
+# ──────────────────────────────────────────────
+#  Core Deep Learning
+# ──────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0          # không dùng trực tiếp nhưng giữ sync với torch
+
+# Model hub (lấy pretrained từ GitHub/HuggingFace)
+timm>=0.9.12
+
+# ──────────────────────────────────────────────
+#  Medical Imaging / CT Processing
+# ──────────────────────────────────────────────
+SimpleITK>=2.3.0            # load file .mhd / .raw
+pylidc>=0.2.3               # LIDC-IDRI annotation parser (optional, có fallback XML)
+
+# ──────────────────────────────────────────────
+#  Image Processing
+# ──────────────────────────────────────────────
+opencv-python>=4.8.0        # CLAHE, resize, colormap (Grad-CAM)
+Pillow>=10.1.0              # load PNG/JPG/BMP
+albumentations>=1.3.1       # augmentation pipeline (Elastic, CoarseDropout, v.v.)
+
+# ──────────────────────────────────────────────
+#  Data
+# ──────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.1.0               # đọc NIH Data_Entry_2017.csv
+scikit-learn>=1.3.0         # train_test_split, classification_report, roc_curve
+
+# ──────────────────────────────────────────────
+#  Visualization & Logging
+# ──────────────────────────────────────────────
+matplotlib>=3.8.0
+seaborn>=0.13.0             # confusion matrix heatmap
+tensorboard>=2.14.0         # training curves (tensorboard --logdir outputs/logs)
+tqdm>=4.66.0                # progress bar
+
+# ──────────────────────────────────────────────
+#  Utilities
+# ──────────────────────────────────────────────
+pyyaml>=6.0.1               # dùng nếu export config sang YAML
