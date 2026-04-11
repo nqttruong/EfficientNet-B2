@@ -7,8 +7,7 @@ __pycache__/
 venv/
 .env/
 
-# Jupyter
-.ipynb_checkpoints/
+*.zip
 
 # Model weights
 *.pth
